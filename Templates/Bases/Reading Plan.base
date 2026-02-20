@@ -1,0 +1,21 @@
+filters:
+  and:
+    - file.ext == "md"
+    - categories.contains(link("References"))
+    - reference_type == "Book"
+views:
+  - type: table
+    name: Reading Plan
+    order:
+      - file.name
+      - plan
+      - status
+      - author
+      - via
+      - created
+    sort: []
+    columnSize:
+      file.name: 320
+      plan: 260
+      status: 120
+      via: 300

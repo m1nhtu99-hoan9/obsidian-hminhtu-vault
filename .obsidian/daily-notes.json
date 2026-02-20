@@ -1,0 +1,5 @@
+{
+  "format": "YYYY-MM-DD_HH-mm",
+  "folder": "Journaling",
+  "template": "Templates/Journal Template.md"
+}

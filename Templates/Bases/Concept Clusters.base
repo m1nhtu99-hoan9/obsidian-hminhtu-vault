@@ -1,0 +1,19 @@
+filters:
+  and:
+    - file.ext == "md"
+    - categories.contains(link("Concept Clusters"))
+    - '!file.path.contains("Templates")'
+views:
+  - type: table
+    name: Concept Clusters
+    order:
+      - file.name
+      - cluster
+      - references
+      - status
+      - created
+    sort: []
+    columnSize:
+      file.name: 360
+      cluster: 300
+      references: 320

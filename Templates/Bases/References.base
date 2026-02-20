@@ -1,0 +1,26 @@
+filters:
+  and:
+    - file.ext == "md"
+    - categories.contains(link("References"))
+    - '!file.path.contains("Templates")'
+views:
+  - type: table
+    name: References
+    order:
+      - file.name
+      - reference_type
+      - plan
+      - status
+      - author
+      - year
+      - via
+      - topics
+      - created
+      - last
+    sort: []
+    columnSize:
+      file.name: 320
+      reference_type: 130
+      plan: 220
+      status: 120
+      via: 280

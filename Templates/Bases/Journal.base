@@ -1,0 +1,18 @@
+filters:
+  and:
+    - file.ext == "md"
+    - file.path.contains("/Self-governance/Journal/")
+views:
+  - type: table
+    name: Journal
+    order:
+      - file.name
+      - created
+      - month
+      - mood
+      - focus
+    sort: []
+    columnSize:
+      file.name: 260
+      created: 180
+      month: 120
